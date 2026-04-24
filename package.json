@@ -1,0 +1,11 @@
+{
+  "name": "customer-order-tracker",
+  "version": "1.0.0",
+  "description": "Customer intake and order status tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js"
+  }
+}
